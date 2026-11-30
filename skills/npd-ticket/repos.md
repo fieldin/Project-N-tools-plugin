@@ -9,10 +9,13 @@ branch from, never the local clone's current branch.
 | `Project_N_bootloader` | `fxn_integration` | change (always asks for plan approval first) |
 | `FX-bringup` | `master` | change |
 | `n-project-monitor` | `master` | change (device dashboard: FastAPI backend + React frontend; a merge deploys nothing) |
-| `logger_client` | `main` | read only (Project_N submodule) |
+| `logger_client` | `main` | change (telemetry/log schema + generator; submodule of `Project_N` and `logs_receiver`) |
 | `Fieldin_config_tool` | `master` | not yet (later phase): file the ticket, agents won't pick it up |
-| `logs_receiver` | `main` | not yet (later phase) |
+| `logs_receiver` | `main` | change (server that decodes device logs; a merge deploys nothing) |
 | `fld-gateway` | `main` | not yet (later phase) |
+
+A schema change touches three repos: one ticket covering `logger_client` first, then the submodule
+bump in both `Project_N` and `logs_receiver` once the `logger_client` PR is merged.
 
 Any other repo (e.g. `Project_N_zephyr`, which is out of scope): warn the person that the agents
 won't work there before writing the ticket.
