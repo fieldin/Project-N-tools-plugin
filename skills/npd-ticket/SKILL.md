@@ -42,10 +42,12 @@ Files next to this one: `templates.md` (ticket structure), `labels.md` (the only
    small, ordered, with "is blocked by" between them. Recommend the split; the person confirms.
 4. **Interview.** Contradictions from step 2 come first ("The request says X; the repo says Y.
    Recommended: Y, because …"). Then only the open points, from this list, each with a recommendation:
-   - Work type: Bug (something broke), Story (new capability), Task (maintenance, docs, tooling),
-     Epic (needs splitting).
+   - Work type: Bug (something broke), Feature (a capability the product doesn't have today),
+     Story (a change users notice to something that already exists), Task (maintenance, docs,
+     tooling), Epic (needs splitting).
    - Per-type details from `templates.md` (Bug: reproduce steps, expected vs actual, environment,
-     evidence, severity; Story: the user story; Task: definition of done).
+     evidence, severity; Feature: the user story, and who gets it and where; Story: the user story;
+     Task: definition of done).
    - Acceptance criteria and the Bench verification table (`templates.md`): for every acceptance
      criterion a row with a `bench-run` profile or exact command, the exact pass condition and a
      timeout. Ask whether each check can run unattended on FXN_6; anything needing a hand at the

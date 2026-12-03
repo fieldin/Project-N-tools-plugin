@@ -82,7 +82,20 @@ or: n/a: <why no bench test, e.g. docs only>
 <Critical: field devices affected / High: blocks testing / Medium / Low>
 ````
 
+### Feature
+A capability the product doesn't have today (e.g. bulk delete). A change to something that already
+exists is a Story.
+```markdown
+## User story
+As a <role>, I want <capability>, so that <benefit>.
+
+## Who and where
+<Which roles get it, where it appears (page, command, MQTT topic, CLI), and any permission or
+setting that gates it.>
+```
+
 ### Story
+A change users notice to something that already exists (e.g. a different confirm step).
 ```markdown
 ## User story
 As a <role>, I want <capability>, so that <benefit>.
